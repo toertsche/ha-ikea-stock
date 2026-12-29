@@ -4,7 +4,7 @@
 
 ## Installation (HACS)
 
-1. HACS → ⋮ → *Benutzerdefinierte Repositories* → https://https://github.com/toertsche/ha-ikea-stock, Kategorie *Integration*.
+1. HACS → ⋮ → *Benutzerdefinierte Repositories* → https://github.com/toertsche/ha-ikea-stock, Kategorie *Integration*.
 2. Installieren, Home Assistant neu starten.
 3. *Einstellungen → Geräte & Dienste → Integration hinzufügen → IKEA Stock Watch*.
 
